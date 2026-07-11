@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Multi Social Uploader</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📤 Multi Social Uploader</h1>
+
+        <p class="subtitle">
+            Upload Images & Videos to Multiple Platforms
+        </p>
+
+        <!-- File Upload -->
+
+        <label class="upload-box">
+
+            <input
+                type="file"
+                id="media"
+                accept="image/*,video/*"
+                multiple
+                hidden>
+
+            <span>
+                📁 Tap Here to Select Images / Videos
+            </span>
+
+        </label>
+
+        <!-- Selected Files -->
+
+<div id="fileList"></div>
+
+<div id="previewContainer"></div>
+
+        <!-- Caption -->
+
+        <textarea
+            id="caption"
+            placeholder="Write your caption..."></textarea>
+
+        <!-- Hashtags -->
+
+        <input
+            type="text"
+            id="hashtags"
+            placeholder="#viral #reels #shorts">
+
+        <!-- Platforms -->
+
+        <h3>Select Platforms</h3>
+
+        <div class="platforms">
+
+            <label>
+                <input
+                    type="checkbox"
+                    id="facebook">
+
+                Facebook
+            </label>
+
+            <label>
+                <input
+                    type="checkbox"
+                    id="instagram">
+
+                Instagram
+            </label>
+
+            <label>
+                <input
+                    type="checkbox"
+                    id="tiktok">
+
+                TikTok
+            </label>
+
+            <label>
+                <input
+                    type="checkbox"
+                    id="youtube">
+
+                YouTube
+            </label>
+
+        </div>
+
+        <!-- Publish -->
+
+        <button id="publishBtn">
+
+            🚀 Publish
+
+        </button>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
